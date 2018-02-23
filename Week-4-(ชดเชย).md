@@ -5,7 +5,8 @@
 เพราะไม่เปิดซอส การพัฒนาก็เกิดขึ้นยาก 
 
 บ.ในเมื่อก่อนไม่ค่อยจะเปิด source ให้คนอื่นดู เทคโนโลยีค่อนข้างปิด การพัฒนาต่างๆจึงยาก 
-และไม่เป็นไปในรูปแบบเดียวกัน พัฒนาไปคนละทิศทางกัน เพราะยังไม่มี standard พอเข้ามาสู่ยุคใหม่ เริ่มมีการเปิด source code จึงเริ่มตั้ง standard 
+และไม่เป็นไปในรูปแบบเดียวกัน พัฒนาไปคนละทิศทางกัน เพราะยังไม่มี standard พอเข้ามาสู่ยุคใหม่ 
+เริ่มมีการเปิด source code จึงเริ่มตั้ง standard 
 ```
 
 **mainframe**
@@ -46,9 +47,26 @@ sql ผ่าน internet
 3. client -> UI
 (+) maintain logic ง่าย
 (+) UI ไม่ถูก lock ภาษาแล้ว จะ lock แค่ระหว่าง DB กับ App
-(+) ปั๊ม db กับ app เพิ่มได้ -> web survice
+(+) ปั๊ม db กับ app เพิ่มได้ -> web service
 ```
 
+**Web server**
+```
+1. html
+2. web server
+3. เชื่อมด้วย http
+แสดงข้อมูลจาก html -> UI
+web มาจาก service provider
+web server: Apache tomcat, Glass fish, weblogic, XAMPP, 
+.net ใช้ IIS(Internet Information Server), *NGINX เอนจินเอกซ์
+Apache มากจาก A-patchy คือใครอยากได้ไรก็ patch เพิ่ม feature ไปเรื่อย ๆ วัฒนธรรม open source เริ่มเกิดขึ้น
+```
 
+**Web service**
+```
+ส่งข้อมูลกันด้วย protocol http
+|xml | <- ไว้แสดงข้อมูล และอธิบายข้อมูล
+|soap|
+|http|
 
-
+```
