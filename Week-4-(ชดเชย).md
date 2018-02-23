@@ -70,3 +70,14 @@ Apache มากจาก A-patchy คือใครอยากได้ไร
 |soap| <- ไว้เรียกชื่อ function ตัวแทนของ function เพราะ data ไม่เคยจะใช้ url เลยต้องมีตัวเข้ามาช่วย
 |http|
 ```
+```
+soa (service oriented architecture) - สถาปัตยกรรมที่มุ่งเน้นการบริการที่ใช้งานร่วมกัน
+มาจาก client-server(ที่ไม่มีการแบ่งปันข้อมูล) แปลงเป็น web service ที่รับ xml เข้ามาได้
+มี sw ที่แปลง sw พวกนั้นเป็น standard -> ESB (Enterprise service bus)
+หน้าที่คือ connect เข้าไปหา sw data เป็น Adapter ไว้แปลง 
+BPM(business process management) ใช้เรียงข้อมูล
+Portal ให้หน้าจอมารวมกันได้ 
+1. ESB
+2. BPM
+3. Portal
+```
